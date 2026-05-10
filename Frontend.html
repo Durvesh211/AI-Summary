@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang = "en">
+<head>
+  <title> Summarization </title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+<div id="loginSection">
+    <h2>Login</h2>
+    <div class ="login_fields">
+      <div class="login-card">
+        <input type="text" id="username" placeholder="Enter username">
+        <input type="password" id="password" placeholder="Enter password">
+        <button onclick="login()">Login</button>
+      </div>
+      <p id="login-error" style="color:black"></p>
+    </div>
+</div>
+
+<div id="mainApp" style="display:none">
+  <div style="text-align:center" id="outer">
+    <div id="inner">
+    <div id="title">
+      <h> AI Agent for Text Summarization </h>
+    </div>
+     <div id ="para">
+      <p>
+        Summarize documents, extract keywords, create bullet points,
+        translate summaries and export to PDF instantly.
+      </p>
+     </div>
+
+    <br>
+    <img src = "https://www.yomu.ai/_next/image?url=https%3A%2F%2Fmars-images.imgix.net%2Fseobot%2Fyomu.ai%2F6590c79cd601b65b9b9bb555-ed59a499c82f6fd2f1c6cce01b92e54f.png%3Fauto%3Dcompress&w=1920&q=75" width="1000" height="600">
+    </div>
+    <div id="container">
+      <h1> Summarization </h1>
+      <main>
+        <div class="tabs">
+          <button id="textInput">Enter Text </button>
+          <button id="pdfInput"> PDF Input </button>
+        </div>
+        <div id="textSection">
+          <h2>Enter the text you want to summarize</h2>
+          <br>
+          <textarea id="input_text" placeholder=" Enter the text want to summarize"> </textarea>
+          <br>
+        </div>
+        <div id="pdfSection">
+          <div id="uploadBox">
+          <p> Click to add PDF</p>
+          <input type ="file" id="fileInput" accept=".pdf">
+          </div>
+        </div>
+        <div id="summary-buttons">
+        <br>
+        <button id="Long_Summarize" onclick="handleSummarize('long')">Long Summary</button>
+        <button id="Short_Summarize" onclick="handleSummarize('short')">Short Summary</button>
+        <br>
+        </div>
+        <p id="output-label">Summary</p>
+        <div id="output"></div>
+        <br>
+        <button onclick="BulletPoints()">Convert to bullet points</button>
+        <br>
+        <div id="keyword-output"></div>
+        <br>
+        <button onclick="extractKeywords()">Extract Keywords </button>
+        <br>
+        <div id="extract_keyword"></div>
+        <br><br>
+        <label id = "select-language">Select Language</label>
+        <select name="Select Language" id="select_language">
+          <option value="English">English</option>
+          <option value="Marathi">Marathi</option>
+          <option value="Hindi">Hindi</option>
+          <option value="French">French</option>
+        </select>
+        <br>
+        <br>
+        <button onclick="translateSummary()">Translate Summary </button>
+        <br>
+        <div id="translation-output"> </div>
+        <br>
+        <button id="exportToPdf" onclick="exportToPdf()">Export To PDF </button>
+      </main>
+    </div>
+  </div>
+  <script src="script.js"></script>
+  </div>
+</body>
+</html>

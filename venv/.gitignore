@@ -1,0 +1,13 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyd
+*.dll
+*.so
+.env
+node_modules/
+*.egg-info/
+dist/
+build/
+.DS_Store
