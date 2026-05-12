@@ -98,7 +98,7 @@ async def upload(file: UploadFile = File(...), summary_type: str = "short"):
     summaries = []
     for chunk in chunks:
         result = summarizer(chunk,
-                            max_new_tokens=200,
+                            truncation=True,
                             **params
                             )
         summaries.append(result[0]["summary_text"])

@@ -1,155 +1,155 @@
-h1{
-color: black;
-}
+    h1{
+    color: black;
+    }
 
-body{
- font-family: "Lato", sans-serif;
- background-color: #f5f7fa;
-}
+    body{
+     font-family: "Lato", sans-serif;
+     background-color: #f5f7fa;
+    }
 
-#loginSection {
-  max-width: 500px;
-  margin: 200px auto;
-  background: grey;
-  padding: 20px;
-  border-radius: 16px;
-  text-align: center;
-}
+    #loginSection {
+      max-width: 500px;
+      margin: 200px auto;
+      background: grey;
+      padding: 20px;
+      border-radius: 16px;
+      text-align: center;
+    }
 
-.login-card {
-  width: 400px;
-  background: white;
-  padding: 40px;
-  border-radius: 24px;
-  text-align: center;
-}
+    .login-card {
+      width: 400px;
+      background: white;
+      padding: 40px;
+      border-radius: 24px;
+      text-align: center;
+    }
 
-#para{
-    font-size=9px;
-}
-
-
-#title{
-  font-size:30px;
-  font-weight:Bold;
-  color: black;
-}
-
-#outer{
-  max-width: 1000px;
-  margin: 40px auto;
-}
-
-#input_text {
-  font-size: 16px;
-}
-
-#pdfSection {
-  display: none;
-}
-
-#container{
-background: white;
-  border-radius: 16px;
-  padding: 30px;
-}
-
-#output,
-#keyword-output,
-#extract_keyword,
-#translation-output,
-#input_text {
-  width: 900px;
-  height: 100px;
-  padding: 10px;
-  border: 3px solid gray;
-  border-radius: 5px;
-  margin: 10px;
-  font-size: 12px;
-  }
-
-.login_fields{
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-
-}
-
-#select-language{
-  padding: 10px 20px;
-  background-color: brown;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  }
-
-#select_language{
-  padding: 10px 30px;
-  background-color:grey;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  }
-
-.tabs {
-  display: flex;
-  justify-content: center;
-  gap: 10px;
-}
-
-#uploadBox{
-    width:300px;
-    height:100px;
-    margin: 20px auto;
-    color: white;
-    border: 2px dashed black;
-    border-radius: 6px;
-    background-color: gray;
-    transition: 0.5s;
-    display:flex;
-    justify-content:center;
-    align-items:center;
-    cursor:pointer;
-}
-
-#uploadBox:hover {
-  border-color: black;
-  background-color: #f0f8ff;
-}
-
-#pdfSection{
-display : none
-}
-
-button{
-  padding: 10px 20px;
-  background-color: brown;
-  color: white;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  margin-top:15px;
-  margin-bottom:15px;
-}
-
-#Summarize{
-  margin-bottom:100px;
-  }
-
-#fileInput{
-display:none
-}
+    #para{
+        font-size=9px;
+    }
 
 
+    #title{
+      font-size:30px;
+      font-weight:Bold;
+      color: black;
+    }
 
-#output-label {
-  font-size: 28px;
-  font-weight: 600;
-  letter-spacing: 1.2px;
-  margin-bottom: 40px;
-  display: none;
-}
+    #outer{
+      max-width: 1000px;
+      margin: 40px auto;
+    }
 
-#output-label.visible {
-  display: block;
-}
+    #input_text {
+      font-size: 16px;
+    }
+
+    #pdfSection {
+      display: none;
+    }
+
+    #container{
+    background: white;
+      border-radius: 16px;
+      padding: 30px;
+    }
+
+    #output,
+    #keyword-output,
+    #extract_keyword,
+    #translation-output,
+    #input_text {
+      width: 900px;
+      height: 100px;
+      padding: 10px;
+      border: 3px solid gray;
+      border-radius: 5px;
+      margin: 10px;
+      font-size: 12px;
+      }
+
+    .login_fields{
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+
+    }
+
+    #select-language{
+      padding: 10px 20px;
+      background-color: brown;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      }
+
+    #select_language{
+      padding: 10px 30px;
+      background-color:grey;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      }
+
+    .tabs {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    #uploadBox{
+        width:300px;
+        height:100px;
+        margin: 20px auto;
+        color: white;
+        border: 2px dashed black;
+        border-radius: 6px;
+        background-color: gray;
+        transition: 0.5s;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        cursor:pointer;
+    }
+
+    #uploadBox:hover {
+      border-color: black;
+      background-color: #f0f8ff;
+    }
+
+    #pdfSection{
+    display : none
+    }
+
+    button{
+      padding: 10px 20px;
+      background-color: brown;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top:15px;
+      margin-bottom:15px;
+    }
+
+    #Summarize{
+      margin-bottom:100px;
+      }
+
+    #fileInput{
+    display:none
+    }
+
+
+
+    #output-label {
+      font-size: 28px;
+      font-weight: 600;
+      letter-spacing: 1.2px;
+      margin-bottom: 40px;
+      display: none;
+    }
+
+    #output-label.visible {
+      display: block;
+    }
